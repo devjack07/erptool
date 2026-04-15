@@ -1,0 +1,12 @@
+backend/target/
+backend/backend_log*.txt
+backend_log.txt
+backend_log_2.txt
+.vscode/
+.settings/
+.project
+.idea/
+*.iml
+frontend/node_modules/
+frontend/dist/
+frontend/.env
